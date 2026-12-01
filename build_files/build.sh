@@ -30,9 +30,9 @@ wget 'https://discord.com/api/downloads/distributions/app/installers/latest?chan
 dnf5 install -y /tmp/Discord.rpm
 
 # Install JetBrains Toolbox from downloaded tar ball
-wget https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.9.1.89198.tar.gz -O /tmp/jetbrains-toolbox-3.9.1.89198.tar.gz
-tar -xvzf /tmp/jetbrains-toolbox-3.9.1.89198.tar.gz -C /usr/share/
-ln -s /usr/share/jetbrains-toolbox-3.9.1.89198/bin/jetbrains-toolbox /usr/bin/jetbrains-toolbox
+wget https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.0.90010.tar.gz -O /tmp/jetbrains-toolbox-3.10.0.90010.tar.gz
+tar -xvzf /tmp/jetbrains-toolbox-3.10.0.90010.tar.gz -C /usr/share/
+ln -s /usr/share/jetbrains-toolbox-3.10.0.90010/bin/jetbrains-toolbox /usr/bin/jetbrains-toolbox
 
 # Install Google Cloud SDK
 wget https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-cli-linux-x86_64.tar.gz -O /tmp/google-cloud-cli-linux-x86_64.tar.gz
