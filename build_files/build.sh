@@ -2,6 +2,9 @@
 
 set -ouex pipefail
 
+# Install VLC first as we need to override the .desktop files below after install
+dnf5 install -y vlc
+
 # Copy the contents of system_files/ of the git repo to /
 cp -avf "/ctx/system_files"/. /
 
@@ -13,6 +16,7 @@ dnf5 install -y kubernetes-client
 dnf5 install -y helm
 dnf5 install -y wireguard-tools
 dnf5 install -y rustup
+dnf5 install -y java-latest-openjdk-devel
 
 # Install RPM fusion repo
 dnf5 install -y https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm
@@ -21,7 +25,6 @@ dnf5 install -y https://download1.rpmfusion.org/free/fedora/rpmfusion-free-relea
 dnf5 install -y libaacs 
 dnf5 install -y libbdplus 
 dnf5 install -y libbluray-bdj 
-dnf5 install -y vlc
 
 # Install Proton utilities from downloaded RPMs
 wget https://proton.me/download/mail/linux/1.16.1/ProtonMail-desktop-beta.rpm -O /tmp/proton/ProtonMail.rpm
