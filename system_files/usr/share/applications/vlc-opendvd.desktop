@@ -1,9 +1,0 @@
-[Desktop Entry]
-Version=1.0
-Name=VLC media player (DVD)
-NoDisplay=true
-Exec=env LD_LIBRARY_PATH=/var/lib/flatpak/app/com.makemkv.MakeMKV/current/active/files/lib JAVA_HOME=/usr/lib/jvm/java-latest-openjdk/ /usr/bin/vlc --started-from-file dvd://%f
-Icon=vlc
-Terminal=false
-Type=Application
-MimeType=x-content/video-dvd
