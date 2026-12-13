@@ -5,6 +5,9 @@ set -ouex pipefail
 # Copy the contents of system_files/ of the git repo to /
 cp -avf "/ctx/system_files"/. /
 
+touch /etc/default/keybase
+dnf5 install -y https://prerelease.keybase.io/keybase_amd64.rpm
+ 
 ### Install packages from fedora repos
 dnf5 install -y oo7-cli
 dnf5 install -y greetd
