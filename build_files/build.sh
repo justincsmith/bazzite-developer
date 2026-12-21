@@ -17,8 +17,8 @@ dnf5 install -y rustup
 # Install Proton utilities from downloaded RPMs
 dnf5 install -y https://proton.me/download/mail/linux/1.16.1/ProtonMail-desktop-beta.rpm
 dnf5 install -y https://proton.me/download/bridge/protonmail-bridge.x86_64.rpm
-dnf5 install -y https://proton.me/download/pass/linux/proton-pass-1.44.1-1.x86_64.rpm
-dnf5 install -y https://proton.me/download/meet/linux/1.0.14/ProtonMeet-desktop.rpm
+dnf5 install -y https://proton.me/download/pass/linux/proton-pass-1.46.0-1.x86_64.rpm
+dnf5 install -y https://proton.me/download/meet/linux/1.0.15/ProtonMeet-desktop.rpm
 
 # Install keybase from downloaded RPM
 touch /etc/default/keybase
@@ -28,9 +28,9 @@ dnf5 install -y https://prerelease.keybase.io/keybase_amd64.rpm
 dnf5 install -y 'https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=linux&arch=x64&format=rpm'
 
 # Install JetBrains Toolbox from downloaded tar ball
-wget https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.0.90010.tar.gz -O /tmp/jetbrains-toolbox-3.10.0.90010.tar.gz
-tar -xzf /tmp/jetbrains-toolbox-3.10.0.90010.tar.gz -C /usr/share/
-ln -s /usr/share/jetbrains-toolbox-3.10.0.90010/bin/jetbrains-toolbox /usr/bin/jetbrains-toolbox
+wget https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.1.90348.tar.gz -O /tmp/jetbrains-toolbox-3.10.1.90348.tar.gz
+tar -xzf /tmp/jetbrains-toolbox-3.10.1.90348.tar.gz -C /usr/share/
+ln -s /usr/share/jetbrains-toolbox-3.10.1.90348/bin/jetbrains-toolbox /usr/bin/jetbrains-toolbox
 
 # Install Google Cloud SDK
 wget https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-cli-linux-x86_64.tar.gz -O /tmp/google-cloud-cli-linux-x86_64.tar.gz
