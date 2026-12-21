@@ -5,6 +5,10 @@ set -ouex pipefail
 # Copy the contents of system_files/ of the git repo to /
 cp -avf "/ctx/system_files"/. /
 
+# Install penguin mail from its repo
+wget https://c9dev.github.io/penguin-mail/rpm/penguin-mail.repo -O /etc/yum.repos.d/penguin-mail.repo
+dnf install -y penguin-mail
+
 ### Install packages from fedora repos
 dnf5 install -y oo7-cli
 dnf5 install -y greetd
