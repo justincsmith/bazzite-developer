@@ -31,6 +31,9 @@ dnf5 install -y https://prerelease.keybase.io/keybase_amd64.rpm
 # Install Discord from downloaded RPM
 dnf5 install -y 'https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=linux&arch=x64&format=rpm'
 
+# Install mongo atlas CLI from downloaded RPM
+dnf5 install -y https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_x86_64.rpm
+
 # Install JetBrains Toolbox from downloaded tar ball
 wget https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.1.90348.tar.gz -O /tmp/jetbrains-toolbox-3.10.1.90348.tar.gz
 tar -xzf /tmp/jetbrains-toolbox-3.10.1.90348.tar.gz -C /usr/share/
